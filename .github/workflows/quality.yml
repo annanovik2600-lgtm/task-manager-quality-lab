@@ -19,17 +19,17 @@ concurrency:
 
 jobs:
   quality:
-    name: Tests and static analysis (Windows / Java 21)
+    name: Tests and static analysis (Windows / Java 25)
     runs-on: windows-latest
     steps:
       - name: Checkout source
         uses: actions/checkout@v7
 
-      - name: Set up Java 21 and Maven cache
+      - name: Set up Java 25 and Maven cache
         uses: actions/setup-java@v6
         with:
           distribution: temurin
-          java-version: '21'
+          java-version: '25'
           cache: maven
 
       - name: Show tool versions
